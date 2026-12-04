@@ -9,7 +9,8 @@ Dans le cadre de notre formation, une sortie pédagogique a été effectuée à 
 - Découvrir le calculateur et son rôle ;
 - Comprendre les ressources nécessaires à son fonctionnement ;
 - Visiter les infrastructures techniques de l’IMSP ;
-- Échanger avec les personnes chargées de leur exploitation et de leur maintenance.
+- Discuter
+avec les personnes chargées de leur exploitation et de leur maintenance.
 
 ## Contenu du dépôt
 
